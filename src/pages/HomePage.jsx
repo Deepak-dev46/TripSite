@@ -31,7 +31,7 @@ const AD_SLIDES = [
     description:
       "Book luxury private villas now and unlock exclusive complimentary yacht tours.",
     image:
-      "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=1200&q=80",
+      "https://blog-content.ixigo.com/wp-content/uploads/2019/10/Cherrapunji.jpg",
     tag: "PROMO AD",
   },
   {
@@ -40,7 +40,7 @@ const AD_SLIDES = [
     description:
       "Immerse yourself in heritage luxury packages with expert local curators.",
     image:
-      "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1200&q=80",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_uHzjQ6Vd6nZwV7IvUslqxH0z_skzzj_EWY05CbAwoe6XDJ3lwcoQa24&s=10",
     tag: "SPONSORED",
   },
   {
@@ -49,7 +49,7 @@ const AD_SLIDES = [
     description:
       "Premium ski passes & five-star lodge bookings are now officially open for registration.",
     image:
-      "https://images.unsplash.com/photo-1502784444187-359ac186c5bb?auto=format&fit=crop&w=1200&q=80",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5tOBvClqGU5NihEbq7NhNLekh4Fyj47Pxxnk7pECbOcj1sDzSWnLtNPMX&s=10",
     tag: "EXCLUSIVE AD",
   },
 ];
@@ -62,7 +62,7 @@ const FEATURED_DESTINATIONS = [
     rating: 4.9,
     price: "latex 1,850",
     image:
-      "https://images.unsplash.com/photo-1533900298318-6b8da08a523e?auto=format&fit=crop&w=600&q=80",
+      "https://www.cholantours.com/_next/image?url=https%3A%2F%2Fcdn.cholantours.com%2Fcities%2F1768916803-backwaters-allepey.webp&w=3840&q=75",
   },
   {
     title: "Bora Bora, French Polynesia",
@@ -70,7 +70,7 @@ const FEATURED_DESTINATIONS = [
     rating: 5.0,
     price: "3,200",
     image:
-      "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=600&q=80",
+      "https://www.cholantours.com/_next/image?url=https%3A%2F%2Fcdn.cholantours.com%2Fcities%2F1768916803-backwaters-allepey.webp&w=3840&q=75",
   },
   {
     title: "Reykjavík, Iceland",
@@ -78,7 +78,7 @@ const FEATURED_DESTINATIONS = [
     rating: 4.8,
     price: "$2,100",
     image:
-      "https://images.unsplash.com/photo-1504829857797-ddff28127792?auto=format&fit=crop&w=600&q=80",
+      "https://www.cholantours.com/_next/image?url=https%3A%2F%2Fcdn.cholantours.com%2Fcities%2F1768916803-backwaters-allepey.webp&w=3840&q=75",
   },
 ];
 
@@ -385,7 +385,7 @@ export default function HomepageBody() {
 
           <Grid container spacing={4}>
             {FEATURED_DESTINATIONS.map((dest, index) => (
-              <Grid item xs={12} sm={6} md={4} key={index}>
+              <Grid item xs={12} sm={6} md={4} key={index} sx={{width:'31%'}}>
                 <Card
                   sx={{
                     borderRadius: 5,

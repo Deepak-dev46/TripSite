@@ -21,14 +21,14 @@ import MenuIcon from "@mui/icons-material/Menu";
 import SearchIcon from "@mui/icons-material/Search";
 import NotificationsNoneIcon from "@mui/icons-material/NotificationsNone";
 import FlightTakeoffIcon from "@mui/icons-material/FlightTakeoff";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 
 const menuItems = [
   "Home",
   "Destinations",
-  "Packages",
-  "Hotels",
-  "Flights",
+  // "Packages",
+  // "Hotels",
+  // "Flights",
   "About",
   "Contact",
 ];
@@ -36,13 +36,14 @@ const menuItems = [
 export default function TopBar() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [language, setLanguage] = useState("EN");
+  const navigate = useNavigate();
 
   const toggleDrawer = () => {
     setMobileOpen(!mobileOpen);
   };
 
-  const handleRoute = (item) => {
-    alert(item);
+  let handleRoute = (item) => {
+      navigate(`/${item}`)
   };
 
   return (
@@ -97,6 +98,7 @@ export default function TopBar() {
             {menuItems.map((item) => (
               <Button
                 key={item}
+                onClick={() => handleRoute(item)}
                 sx={{
                   color: "#333",
                   fontWeight: 600,
@@ -106,7 +108,6 @@ export default function TopBar() {
                     background: "transparent",
                   },
                 }}
-                onClick={() => handleRoute(item)}
               >
                 {item}
               </Button>
@@ -125,7 +126,7 @@ export default function TopBar() {
               <SearchIcon />
             </IconButton>
 
-            <Select
+            {/* <Select
               size="small"
               value={language}
               onChange={(e) => setLanguage(e.target.value)}
@@ -137,7 +138,7 @@ export default function TopBar() {
               <MenuItem value="EN">EN</MenuItem>
               <MenuItem value="FR">FR</MenuItem>
               <MenuItem value="DE">DE</MenuItem>
-            </Select>
+            </Select> */}
 
             <IconButton>
               <Badge badgeContent={3} color="error">
@@ -151,6 +152,7 @@ export default function TopBar() {
                 textTransform: "none",
                 fontWeight: 600,
               }}
+              onClick={()=>navigate("/Login")}
             >
               Login
             </Button>
@@ -163,6 +165,7 @@ export default function TopBar() {
                 px: 3,
                 boxShadow: "none",
               }}
+              onClick={()=>navigate("/Register")}
             >
               Register
             </Button>
